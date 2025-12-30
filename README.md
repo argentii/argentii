@@ -1,12 +1,7 @@
-- 👋 Hi, I’m @argentii
-- 👀 I’m interested in git-ing gud
-- 🌱 I’m currently learning more C++
-- 💞️ I’m looking to collaborate on beginner python & C++ projects
-- 📫 How to reach me ... smoke signal
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I'm not a bot, I think
-
-                             therefore I am
+👋 Hi, I’m @argentii, student at [REDACTED]
+I’m currently learning more C++ and getting into DSA. Dabbling in some rust.
+Looking to collaborate on beginner python & C++ projects
+Pronouns: He/Him
 
 <!---
 argentii/argentii is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
