@@ -1,6 +1,6 @@
 👋 Hi, I’m @argentii, student at [REDACTED]
 I’m currently learning more C++ and getting into DSA. Dabbling in some rust.
-Looking to collaborate on beginner python & C++ projects
+Looking to collaborate on beginner python & C++ projects 👀
 Pronouns: He/Him
 
 <!---
