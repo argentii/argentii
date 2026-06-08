@@ -1,6 +1,6 @@
 # 👋 Hi, I’m @argentii, student at __[REDACTED]__.  
 He/Him  
-I’m currently building upon my C++ skills and getting into DSA. Dabbling in some rust and python outside of class.  
+I’m currently building upon my C++ skills. Dabbling in some rust and python outside of class.  
 Looking to collaborate on python & C++ projects 👀  
 
 <!---
