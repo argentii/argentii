@@ -1,4 +1,4 @@
-# 👋 Hi, I’m @argentii, student at __[REDACTED]__.  
+# 👋 Hi, I’m @argentii, student at __UMBC__.  
 He/Him  
 I’m currently building upon my C++ skills. Dabbling in some rust and python outside of class.  
 Looking to collaborate on python & C++ projects 👀  
