@@ -1,6 +1,6 @@
-# 👋 Hi, I’m @argentii, student at __UMBC__.  
+# 👋 Hi, I’m Isaac, student at __UMBC__.  
 He/Him  
-I’m currently building upon my C++ skills. Dabbling in some rust and python outside of class.  
+I’m currently building upon my C++ skills. Dabbling in some rust and kotlin outside of class.  
 Looking to collaborate on python & C++ projects 👀  
 
 <!---
