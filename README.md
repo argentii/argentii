@@ -1,8 +1,5 @@
-# 👋 Hi, I’m Isaac, student at __UMBC__.  
-He/Him  
-I’m currently building upon my C++ skills. Dabbling in some rust and kotlin outside of class.  
-Looking to collaborate on python & C++ projects 👀  
-
+# 👋 Hi, I’m Isaac, CS & Philosophy student at __UMBC__.  
+I'm interested in solving problems to save people time and effort. This profile holds the software side of this pursuit.
 <!---
 argentii/argentii is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
